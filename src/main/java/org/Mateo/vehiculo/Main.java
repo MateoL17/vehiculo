@@ -13,7 +13,7 @@ public class Main {
 
         System.out.println("====== SISTEMA DE VEHÍCULOS ======");
 
-        // Crear camioneta terrestre
+        // Menu para crear camioneta terrestre
         System.out.println("\n--- CREAR CAMIONETA TERRESTRE ---");
         System.out.print("Velocidad actual: ");
         int velActualTerrestre = scanner.nextInt();
@@ -27,7 +27,7 @@ public class Main {
 
         Terrestre camioneta = new Terrestre(velActualTerrestre, velMaxTerrestre, llantas, uso);
 
-        // Crear moto acuática
+        // Menu para crear moto acuática
         System.out.println("\n--- CREAR MOTO ACUÁTICA ---");
         System.out.print("Velocidad actual: ");
         int velActualAcuatica = scanner.nextInt();
@@ -76,6 +76,7 @@ public class Main {
         scanner.close();
     }
 
+    // Menu para operar el vehículo terrestre
     public static void operarTerrestre(Terrestre vehiculo, Scanner scanner) {
         System.out.println("\n--- OPERAR CAMIONETA ---");
         System.out.println("1. Acelerar");
@@ -108,6 +109,7 @@ public class Main {
         }
     }
 
+    // Menu para operar el vehículo acuático
     public static void operarAcuatico(Acuatico vehiculo, Scanner scanner) {
         System.out.println("\n--- OPERAR MOTO ACUÁTICA ---");
         System.out.println("1. Acelerar");
